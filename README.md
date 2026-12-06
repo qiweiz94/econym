@@ -55,7 +55,7 @@ pnpm publish:all      # build + publish every package under the next tag
 
 ```
 packages/
-  plugins/plugin-<name>/   the ten tool plugins (@econym/dsh-plugin-*)
+  plugins/plugin-<name>/   the eleven tool plugins (@econym/dsh-plugin-*)
   guard/budget-governor/   the token-budget circuit breaker (@econym/dsh-budget-governor)
 ```
 
