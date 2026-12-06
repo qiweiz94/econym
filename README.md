@@ -2,6 +2,9 @@
 
 The economy of tokens: an agent-resilience + token-optimization plugin suite for the DeepSeek Harness.
 
+[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![npm](https://img.shields.io/npm/v/@econym/dsh-plugin-pinned-scratchpad?label=%40econym%2Fdsh-plugin-pinned-scratchpad&logo=npm)](https://www.npmjs.com/package/@econym/dsh-plugin-pinned-scratchpad)
+
 Econym is a standalone collection of installable plugins for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). Each plugin is a published npm package that any harness version can load through its `cordis.yml` — the plugins peer-depend on the published `@deepseek-ai/dsh-*` packages with broad version ranges, so npm resolves them against whatever harness you have installed.
 
 ## Packages
@@ -43,7 +46,7 @@ Then reference the plugin id in your profile's `cordis.yml`:
 pnpm install
 pnpm run build        # tsc emit lib/ for all 11 packages
 pnpm run typecheck
-pnpm test             # 486 tests, all keyless
+pnpm test             # 515 tests, all keyless
 pnpm test:consumer-smoke  # boot a plugin against PUBLISHED @deepseek-ai deps in a clean temp project
 pnpm publish:all      # build + publish every package under the next tag
 ```
